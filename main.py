@@ -84,7 +84,7 @@ def delete_last_task():
     conn.row_factory = sqlite3.Row
     cursor = conn.cursor()
 
-    # 가장 마지막에 입력된(id가 가장 큰)
+    # 가장 마지막에 입력된(id가 가장 큰) 1줄 찾기
     cursor.execute("SELECT id, title FROM tasks ORDER BY id DESC LIMIT 1")
     last_row = cursor.fetchone()
 
