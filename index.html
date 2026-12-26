@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DB 연동 할 일 테이블</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>할 일 테이블 (study.db 연동)</h1>
+
+  <div class="toolbar">
+    <input id="task-input" type="text" placeholder="할 일을 입력하세요">
+    <button id="add-btn" type="button">추가</button>
+    <button id="delete-last-btn" type="button" class="danger">마지막 항목 삭제</button>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>번호</th>
+        <th>할 일</th>
+        <th>상태</th>
+      </tr>
+    </thead>
+    <tbody id="task-tbody"></tbody>
+  </table>
+
+  <script src="app.js"></script>
+</body>
+</html>
